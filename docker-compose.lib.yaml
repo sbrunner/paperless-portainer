@@ -3,7 +3,7 @@
 
 services:
   redis:
-    image: docker.io/library/redis:8.10.2
+    image: docker.io/library/redis:8.12.1
     restart: unless-stopped
     volumes:
       - ${REDIS_DATA_VOLUME}:/data
@@ -52,7 +52,7 @@ services:
       - POSTGRES_INITDB_ARGS=--username=${POSTGRES_USER}
 
   mariadb:
-    image: docker.io/library/mariadb:12.3.3
+    image: docker.io/library/mariadb:12.3.4
     restart: unless-stopped
     volumes:
       - ${MARIADB_DATA_VOLUME}:/var/lib/mysql
