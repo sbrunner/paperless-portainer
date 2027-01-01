@@ -3,7 +3,7 @@
 
 services:
   redis:
-    image: docker.io/library/redis:8.12.1
+    image: docker.io/library/redis:8.12.2
     restart: unless-stopped
     volumes:
       - ${REDIS_DATA_VOLUME}:/data
